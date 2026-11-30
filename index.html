@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#050816" />
+    <meta name="theme-color" content="#f7f6fb" />
     <meta name="description" content="Alex Dang (Đặng Xuân Tùng) - Senior Mobile Engineer & Tech Lead specializing in Flutter, iOS Native, Web3 Solana, Clean Architecture & On-Device AI." />
     <meta name="keywords" content="Alex Dang, Dang Xuan Tung, Flutter, iOS, Swift, Mobile Engineer, Tech Lead, Clean Architecture, BLoC, React, Portfolio" />
     <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
@@ -19,9 +19,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
     <title>Alex Dang — Senior Mobile Engineer &amp; Tech Lead</title>
-    <script type="module" crossorigin src="./assets/index-ueh4mabl.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-wtkweAL6.css">
+    <script type="module" crossorigin src="./assets/index-D2FrbQyF.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D3XSSRsU.css">
   </head>
   <body class="bg-primary">
     <div id="root"></div>
