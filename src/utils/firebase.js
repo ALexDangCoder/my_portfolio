@@ -1,4 +1,6 @@
-import firebase from 'firebase';
+import firebase from 'firebase/app';
+import 'firebase/firestore';
+import 'firebase/storage';
 
 // Your web app's Firebase configuration
 // Initialize Firebase
@@ -17,5 +19,7 @@ const firebaseApp = !firebase.apps.length
   : firebase.app();
 
 const db = firebaseApp.firestore();
+
+export const storage = firebaseApp.storage();
 
 export default db;
